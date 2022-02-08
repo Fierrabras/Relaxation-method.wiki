@@ -3,7 +3,9 @@
 This repository contains the main scripts I developed, adapted and/or improved during my M.Sc. thesis. My project consisted of three major steps, which I iterated over for two different physical models:
 
 (1) the construction of a temperature-dependent effective potential and sampling of the parameter space, performed on Mathematica;
+
 (2) the study of the model's electroweak phase transition behaviour, performed on Python with the CosmoTransitions package [1];
+
 (3) the solution of the sphaleron static equations with a relaxation algorithm [2,3], perfomed on Mathematica.
 
 As a post-thesis goal, I intend to adapt the code for (3) to Python for further use in scientific projects.
