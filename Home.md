@@ -12,7 +12,7 @@ As a post-thesis goal, I intend to adapt the code for (3) to Python for further 
 
 ### References:
 
-[1] Lozano-Onrubia, A. (2021). Strong First-Order Electroweak Phase Transitions: A Reassessment of the Sphaleron Decoupling Criterion In two Models with Extended Scalar Sectors (Master thesis, Ruprecht-Karls-Universität Heidelberg).
+[1] Lozano Onrubia, Á. (2021). Strong First-Order Electroweak Phase Transitions: A Reassessment of the Sphaleron Decoupling Criterion In two Models with Extended Scalar Sectors (Master thesis, Ruprecht-Karls-Universität Heidelberg).
 
 [2] Wainwright, C. L. (2012). CosmoTransitions: computing cosmological phase transition temperatures and bubble profiles with multiple fields. Computer Physics Communications, 183(9), 2006-2013.
 
